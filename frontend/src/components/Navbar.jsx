@@ -54,7 +54,7 @@ export default function Navbar() {
                 <>
                   <NavLink to="/login" className={navClass}>Đăng nhập khách hàng</NavLink>
                   <NavLink to="/admin/login" className={navClass}>Đăng nhập Admin</NavLink>
-                  <NavLink to="/register" style={styles.registerBtn}>Đăng ký</NavLink>
+                  <NavLink to="/register" className={navClass}>Đăng ký</NavLink>
                 </>
             )}
           </div>
@@ -69,6 +69,5 @@ const styles = {
   badge: { position: 'absolute', top: -6, right: -2, backgroundColor: 'var(--color-brown)', color: 'var(--color-ivory)', fontSize: 11, fontWeight: 700, borderRadius: 10, padding: '1px 6px' },
   userBox: { display: 'flex', alignItems: 'center', gap: 12, marginLeft: 8 },
   userName: { color: 'var(--color-brown)', fontSize: 13 },
-  logoutBtn: { background: 'transparent', border: '1px solid var(--color-border)', color: 'var(--color-brown)', padding: '7px 12px', borderRadius: 4, cursor: 'pointer', fontSize: 13 },
-  registerBtn: { backgroundColor: 'var(--color-brown)', color: 'var(--color-ivory)', padding: '9px 16px', borderRadius: 4, textDecoration: 'none', fontSize: 13, fontWeight: 600, marginLeft: 4 }
+  logoutBtn: { background: 'transparent', border: '1px solid var(--color-border)', color: 'var(--color-brown)', padding: '7px 12px', borderRadius: 4, cursor: 'pointer', fontSize: 13 }
 }
