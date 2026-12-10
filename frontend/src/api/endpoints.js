@@ -18,6 +18,10 @@ export const heroBannerApi = {
   getActiveSlides: () => apiClient.get('/banners')
 }
 
+export const chatApi = {
+  sendMessage: (message) => apiClient.post('/chat/messages', { message })
+}
+
 export const cartApi = {
   getCart: () => apiClient.get('/cart'),
   addToCart: (productId, quantity) => apiClient.post('/cart', { productId, quantity }),

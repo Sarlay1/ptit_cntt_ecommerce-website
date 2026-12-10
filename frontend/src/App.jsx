@@ -13,6 +13,7 @@ import OrderHistory from './pages/OrderHistory'
 import ProductDetail from './pages/ProductDetail'
 import ProductList from './pages/ProductList'
 import Register from './pages/Register'
+import ChatWidget from './components/ChatWidget'
 
 export default function App() {
   const location = useLocation()
@@ -62,6 +63,7 @@ export default function App() {
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
+      <ChatWidget />
     </>
   )
 }
